@@ -1,12 +1,47 @@
-# React + Vite
+# Sky Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sky Tracker is a React-based weather application that allows users to search for any city and view its current weather conditions. The app fetches live data from a weather API and displays the following information:
 
-Currently, two official plugins are available:
+- **City Name**
+- **Temperature (°C)**
+- **Feels Like (°C)**
+- **Humidity (%)**
+- **Weather Description**
+- **Min/Max Temperature (°C)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The UI is built using Material UI components for a modern look and feel. Weather icons and background images change dynamically based on the current conditions (hot, cold, rainy).
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Search for any city to get real-time weather data
+- Displays temperature, humidity, min/max temperature, and weather description
+- Responsive design with dynamic icons and images
+- Error handling for invalid city names
+
+## Getting Started
+
+1. **Clone the repository:**
+
+2. **Install dependencies:**
+
+3. **Set up environment variables:**
+- Create a `.env` file in the root directory.
+- Add your weather API URL and API key:
+  ```
+  VITE_WEATHER_API_URL=<your_api_url>
+  VITE_WEATHER_API_KEY=<your_api_key>
+  ```
+
+4. **Run the app:**
+
+## Technologies Used
+
+- React
+- Vite
+- Material UI
+- JavaScript (ES6+)
+
+## Screenshots
+
+![Sky Tracker Screenshot](https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+
